@@ -24,7 +24,8 @@ The HP LIFE Data Science & Analytics course covers:
 
 Click below to view the certificate:
 
-👉 [HP Data Science & Analytics Certificate](./HP_Data_Science_Analytics_Certificate.pdf)
+👉 [HP Data Science & Analytics Certificate]([Data Science & Analytics.pdf](https://github.com/user-attachments/files/30083793/Data.Science.Analytics.pdf)
+)
 
 ---
 
